@@ -1,0 +1,106 @@
+body.setup-page {
+    margin: 0;
+    font-family: "Consolas", "Segoe UI", monospace;
+    height: 100vh;
+
+    background:
+        radial-gradient(circle at 20% 20%, #1e3a8a 0%, transparent 40%),
+        radial-gradient(circle at 80% 80%, #0ea5e9 0%, transparent 40%),
+        #050814;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Terminal Box */
+.setup-container {
+    width: 420px;
+    padding: 25px;
+
+    background: rgba(10, 15, 28, 0.95);
+    border: 1px solid rgba(59,130,246,0.3);
+    border-radius: 12px;
+
+    box-shadow:
+        0 0 25px rgba(59,130,246,0.15),
+        0 0 60px rgba(14,165,233,0.08);
+
+    position: relative;
+}
+
+/* Top bar (terminal style) */
+.setup-container::before {
+    content: "● ● ●   MikroTik Setup Terminal";
+    position: absolute;
+    top: 10px;
+    left: 15px;
+
+    color: rgba(255,255,255,0.6);
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+/* Title */
+.setup-container h2 {
+    margin-top: 35px;
+    margin-bottom: 20px;
+
+    color: #38bdf8;
+    font-size: 18px;
+    text-align: left;
+}
+
+/* Inputs */
+.setup-container input {
+    width: 100%;
+    margin: 8px 0;
+    padding: 12px;
+
+    background: #0b1220;
+    border: 1px solid rgba(56,189,248,0.2);
+    border-radius: 8px;
+
+    color: #e5e7eb;
+    outline: none;
+
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+/* Neon focus */
+.setup-container input:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 10px rgba(56,189,248,0.25);
+}
+
+/* Button neon */
+.setup-container button {
+    width: 100%;
+    margin-top: 12px;
+    padding: 12px;
+
+    background: transparent;
+    border: 1px solid #38bdf8;
+    border-radius: 8px;
+
+    color: #38bdf8;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.setup-container button:hover {
+    background: #38bdf8;
+    color: #0b1220;
+    box-shadow: 0 0 15px rgba(56,189,248,0.4);
+}
+
+/* Status */
+#statusBox {
+    margin-top: 10px;
+    font-size: 12px;
+    color: #94a3b8;
+    min-height: 18px;
+}

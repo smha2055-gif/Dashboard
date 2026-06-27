@@ -1,0 +1,169 @@
+.profiles-card {
+    background: rgba(17, 24, 39, 0.7);
+    backdrop-filter: blur(10px);
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.06);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+
+.profiles-card .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.profiles-card .card-header h3 {
+    color: #f9fafb;
+    margin: 0;
+}
+
+.profiles-card .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.profiles-card .data-table th {
+    color: #94a3b8;
+    font-size: 14px;
+    padding: 15px;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.profiles-card .data-table td {
+    color: #e2e8f0;
+    padding: 15px;
+    border-bottom: 1px solid rgba(255,255,255,0.03);
+}
+
+.profiles-card .data-table tr:hover {
+    background: rgba(56, 189, 248, 0.05);
+}
+
+.profiles-card .btn-refresh {
+    background: rgba(56, 189, 248, 0.1);
+    color: #38bdf8;
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    padding: 8px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.profiles-card .btn-refresh:hover {
+    background: #38bdf8;
+    color: #000;
+}
+
+.profiles-card .profile-actions {
+    margin-top: 16px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.profiles-card .btn-primary {
+    background: #2563eb;
+    color: #eff6ff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 14px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.profiles-card .btn-primary.full {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(15,23,42,0.72);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+}
+
+.modal.hidden {
+    display: none;
+}
+
+.modal-dialog {
+    width: min(520px, calc(100vw - 24px));
+    background: #111827;
+    border: 1px solid rgba(148,163,184,0.18);
+    border-radius: 8px;
+    padding: 18px;
+    box-shadow: 0 24px 60px rgba(0,0,0,0.5);
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    color: #f9fafb;
+}
+
+.modal-close {
+    background: transparent;
+    border: none;
+    color: #e5e7eb;
+    cursor: pointer;
+    font-size: 22px;
+}
+
+.modal-body {
+    display: grid;
+    gap: 12px;
+}
+
+.modal-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.modal-body label {
+    display: grid;
+    gap: 6px;
+    color: #e5e7eb;
+    font-size: 13px;
+}
+
+.modal-body input,
+.modal-body select {
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.08);
+    background: #0b1220;
+    color: #e5e7eb;
+    padding: 10px 12px;
+}
+
+.modal-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.profiles-card .btn-secondary {
+    background: rgba(148,163,184,0.12);
+    color: #e5eefb;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 14px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+@media (max-width: 640px) {
+    .modal-grid {
+        grid-template-columns: 1fr;
+    }
+}

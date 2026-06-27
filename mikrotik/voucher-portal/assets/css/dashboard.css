@@ -1,0 +1,201 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #0b1220;
+    color: #e5e7eb;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 14px 22px;
+
+    background: rgba(17, 24, 39, 0.9);
+    backdrop-filter: blur(10px);
+
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+/* brand */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #38bdf8;
+    box-shadow: 0 0 10px #38bdf8;
+}
+
+.title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #f9fafb;
+}
+
+/* router info */
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.router-info {
+    font-size: 13px;
+    color: #9ca3af;
+}
+
+.router-info .value {
+    color: #e5e7eb;
+    font-weight: 500;
+}
+
+.separator {
+    margin: 0 6px;
+    opacity: 0.3;
+}
+
+/* logout button */
+.btn-logout {
+    padding: 8px 12px;
+    border-radius: 8px;
+
+    background: rgba(239,68,68,0.15);
+    color: #f87171;
+
+    text-decoration: none;
+    font-size: 13px;
+
+    transition: 0.2s;
+}
+
+.btn-logout:hover {
+    background: rgba(239,68,68,0.25);
+}
+
+/* =========================
+   TABS
+========================= */
+
+.tabs-container {
+    display: flex;
+    gap: 10px;
+
+    padding: 12px 20px;
+
+    background: rgba(17, 24, 39, 0.6);
+    backdrop-filter: blur(8px);
+
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.tab-btn {
+    padding: 10px 14px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: transparent;
+    color: #9ca3af;
+
+    cursor: pointer;
+
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+/* hover */
+.tab-btn:hover {
+    background: rgba(255,255,255,0.05);
+    color: #e5e7eb;
+}
+
+/* active tab */
+.tab-btn.active {
+    background: rgba(56,189,248,0.15);
+    color: #38bdf8;
+
+    box-shadow: 0 0 0 1px rgba(56,189,248,0.25);
+}
+
+/* =========================
+   CONTENT AREA
+========================= */
+
+#content {
+    padding: 20px;
+}
+
+/* tabs sections */
+.tab {
+    display: none;
+    animation: fadeIn 0.25s ease;
+}
+
+.tab.active {
+    display: block;
+}
+
+/* animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(5px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer-tagline {
+    text-align: center;
+    padding: 16px;
+    font-size: 13px;
+    color: #6b7280;
+
+    border-top: 1px solid rgba(255,255,255,0.05);
+
+    margin-top: 20px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+    }
+
+    .tabs-container {
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .user-profile {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
